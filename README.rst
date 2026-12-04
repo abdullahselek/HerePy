@@ -80,9 +80,17 @@ to also run code coverage::
 
     $ uv run pytest --cov=herepy
 
-To run the unit tests against a set of Python versions::
+To run all checks (format, lint, type check and tests) with nox::
 
-    $ tox
+    $ uv run nox
+
+To run only one check, pick a session by name::
+
+    $ uv run nox -s run_tests
+
+To see all available sessions::
+
+    $ uv run nox --list
 
 Models
 ======
